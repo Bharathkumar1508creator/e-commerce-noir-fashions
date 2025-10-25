@@ -1,0 +1,501 @@
+*{
+            padding: 0;
+            margin: 0;
+        }
+        /* html */
+        html{
+            scroll-behavior: smooth;
+        }
+        /* styling a nav-bar */
+        .nav-bar{
+            background-color: black;
+            height: 10vh;
+            position: relative;
+            border: 5px solid hotpink;
+            background-attachment:fixed;
+        }
+        .nav-bar>h1{
+            color: hotpink;
+            padding-top: 10px;
+            position: absolute;
+            font-weight: bolder;
+            font-size: xx-large;
+            padding-left: 30px;
+        }
+        li{
+            display: inline;
+        }
+        ul{
+            float: right;
+             word-spacing: 20px;
+             padding-right: 200px;
+             padding-top: 15px;
+        }
+        a{
+            text-decoration: none;
+            color: hotpink;
+            font-weight: bold;
+            font-size: larger;
+            transform-style: preserve-3d;
+            transform: skew(10deg,0deg);
+            transition: all 0.6s ease ;   
+        }
+        li>a:hover{
+            color: white;
+            padding-bottom: 10px;
+            font-size: xx-large;
+            border-bottom: 5px solid hotpink;
+            transform-style: preserve-3d;
+            transform: skew(10deg,0deg);
+            transition: all 0.6s ease ;
+        } 
+        .button>a{
+            color: white;
+        }
+        .button>a:hover{
+            color: hotpink;
+            transform: none;
+            transition: none;
+        }
+        .button{
+            position: absolute;
+            margin-top: 15px;
+            background-color: hotpink;
+            width: 100px;
+            margin-left: 1200px;
+            width: 110px;
+            height: 30px;
+            border-radius: 10px;
+        }
+        .button:hover{
+            background-color: white;
+        }
+        /* styling a background 1 */
+       .background-1{
+        background-color: black;
+        width: 100%;
+        height: 100vh;
+        position: relative;
+       }
+       /* styling a sub-image */
+       .sub-backimage{
+        position: absolute;
+        top: 30px;
+        left: 70px;
+        background-image: url(sub\ img\ 1.jpg);
+        width: 90%;
+        height: 90vh;
+        background-size: cover;
+       }
+       .sub-cont1{
+        position: absolute;
+       }
+       .sub-cont1>pre{
+        position: absolute;
+        color: white;
+        top: 100px;
+        left: 100px;
+        font-family: italic;
+        font-size: xxx-large;
+        font-weight: bolder;
+        backdrop-filter: blur(150px);
+        box-shadow: 5px 5px 10px 5px white;
+        transform-style: preserve-3d;
+       transition: all 0.6s ease;
+       }
+       .sub-cont1>pre:hover{
+        color: hotpink;
+           transform: translate(100px);
+        transition: all 0.6s ease;
+       }
+       span{
+        color: hotpink;
+       }
+       pre>span:hover{
+        color: white;
+       }
+       .sub-cont1>P{
+        margin-top: 300px;
+        margin-left: 100px;
+         font-weight: bold;
+         font-variant: small-caps;
+       }
+       .cont1>h1{
+         color: hotpink;
+         margin-left: 90px;
+         margin-top: 20px;
+         font-size: xx-large;
+         font-weight: bolder;
+       }
+       .cont2>h1{
+         color: hotpink;
+         margin-left: 90px;
+         margin-top: 20px;
+         font-size: xx-large;
+         font-weight: bolder;
+       }
+       .cont3>h1{
+         color: hotpink;
+         margin-left: 90px;
+         margin-top: 20px;
+         font-size: xx-large;
+         font-weight: bolder;
+       }
+       .sub-cont2>img{
+        margin-left: 700px;
+        margin-top: 45px;
+        border-radius: 10px;
+       }
+       .button2{
+        background-color: hotpink;
+        color: white;
+        height: 30px;
+        width: 180px;
+        font-size: large;
+        font-weight: bolder;
+        border-radius: none;
+        border: 1px solid hotpink;
+        margin-left: 90px;
+        margin-top: 20px;
+       }
+       .button3{
+        background-color: transparent;
+        color: white;
+        height: 30px;
+        width: 180px;
+        font-size: large;
+        font-weight: bolder;
+        border-radius: none;
+        margin-left: 70px;
+        margin-top: 20px;
+       }
+       /* styling a background2 */
+       .background2{
+             background-color: black;
+             width: 100%;
+             height: 100vh;
+             border: 1px white solid;
+       }
+       .sub-cont3>h1{
+        margin-top: 50px;
+        margin-left: 550px;
+        font-family:monospace;
+        font-weight: bolder;
+       }
+       .sub-cont3>p{
+        margin-top: 20px;
+        margin-left: 540px;
+        word-spacing: 20px;
+        font-weight: bolder;
+       }
+       .butthon-div{
+        margin-top: 20px;
+        margin-left: 530px;
+        display: flex;
+        gap: 50px;
+       }
+       .div-1>a{
+        text-decoration: none;
+        color: white;
+       }
+       .div-1>button{
+        width: 50px;
+        height: 30px;
+        transform-style: preserve-3d;
+        transition: all 0.4s ease;
+       }
+       .div-1>button:hover{
+        background-color: transparent;
+        color: hotpink;
+        border: 1px solid white;
+        font-weight: bolder;
+        font-size: larger;
+        width: 80px;
+        transition: all 0.4s ease;    
+       }
+       .div-2>a{
+        text-decoration: none;
+        color: white;
+       }
+       .div-2>button{
+        /* background-color: hotpink; */
+        /* color: white; */
+        width: 80px;
+        height: 30px;
+        transform-style: preserve-3d;
+        transition: all 0.4s ease;
+       }
+       .div-2>button:hover{
+        background-color: transparent;
+        color: hotpink;
+        border: 1px solid white;
+        font-weight: bolder;
+        font-size: larger;
+        width: 100px;
+        transition: all 0.4s ease;    
+       }
+       .div-2>a{
+        text-decoration: none;
+        color: white;
+       }
+       .div-3>button{
+        /* background-color: hotpink;
+        color: white; */
+        width: 100px;
+        height: 30px;
+        transform-style: preserve-3d;
+        transition: all 0.6s ease;
+       }
+       .div-3>button:hover{
+        background-color: transparent;
+        color: hotpink;
+        border: 1px solid white;
+        font-weight: bolder;
+        font-size: larger;
+        width: 140px;
+        transition: all 0.6s ease;    
+       }
+       .img-cont{
+        display: flex;
+        gap: 50px;
+        margin-top: 50px;
+        justify-content: center;
+       }
+       .img-cont-1{
+        border: 3px solid white;
+        height: 350px;
+        text-align: center;
+       }
+       .img-cont-1>img{
+        height:250px;
+        transform-style: preserve-3d;
+        transition: all 0.4s ease;
+       }
+       .img-cont-1>img:hover{
+        height: 350px;
+        transition: all 0.4s ease;
+        box-shadow: 7px 5px 10px 2px white;
+       }
+       .img-cont-1>h4{
+        color: white;
+        padding-top: 20px;
+       }
+       .img-cont-2{
+        border: 3px solid white;
+        height: 350px;
+        text-align: center;
+       }
+       .img-cont-2>img{
+        height:250px;
+        transform-style: preserve-3d;
+        transition: all 0.4s ease;
+       }
+       .img-cont-2>img:hover{
+        height: 350px;
+        transition: all 0.4s ease;
+        box-shadow: 7px 5px 10px 2px white;
+       }
+       .img-cont-2>h4{
+        color: white;
+        padding-top: 20px;
+       }
+       .img-cont-3{
+        border: 3px solid white;
+        height: 350px;
+        text-align: center;
+       }
+       .img-cont-3>img{
+        height:250px;
+        transform-style: preserve-3d;
+        transition: all 0.4s ease;
+       }
+       .img-cont-3>img:hover{
+        height: 350px;
+        transition: all 0.4s ease;
+        box-shadow: 7px 5px 10px 2px white;
+       }
+       .img-cont-3>h4{
+        color: white;
+        padding-top: 20px;
+       }
+       /* styling a background3 */
+       .background3{
+             background-color: black;
+             width: 100%;
+             height: 100vh;
+             border: 1px white solid;
+             position: relative;
+       }
+       .sub-cont-4{
+        margin-top: 50px;
+        margin-left: 20px;
+       }
+       .sub-cont-4>h6{
+        color: hotpink;
+        font-weight: bolder;
+        font-size: medium;
+       }
+       .sub-cont-4>h1{
+        font-weight: bolder;
+        font-size: xx-large;
+        margin-top: 20px;
+       }
+       .sub-cont-4>pre{
+        margin-top: 20px;
+        font-weight: bolder;
+       }
+       .box{
+        margin-left: 20px;
+        margin-top: 20px;
+        gap: 20px;
+       }
+       .box1{
+        background-color: white;
+        text-align: center;
+        height: 200px;
+        width: 150px;
+        border-radius: 5px;
+        border-color: hotpink;
+        border-style: solid;
+        transform-style: preserve-3d;
+        transition:all 0.6s ease;
+       }
+       .box1>h3{
+        /* clip-path: circle(5%); */
+        background-color: hotpink;
+       }
+       .box1:hover{
+        width: 200px;
+        box-shadow: 5px 5px 5px 5px white;
+        transition: all 0.6s ease;
+       }
+       .box1>h2{
+        margin-top: 30px;
+       }
+       .box1>pre{
+        margin-top: 30px;
+        font-weight: bolder;
+        font-size: medium;
+        overflow: hidden;
+       }
+       .box2{
+        background-color: white;
+        text-align: center;
+        height: 200px;
+        width: 150px;
+        border-radius: 5px;
+        border-color: hotpink;
+        border-style: solid;
+        transform-style: preserve-3d;
+        transition:all 0.6s ease;
+       }
+       .box2:hover{
+        width: 200px;
+        box-shadow: 5px 5px 5px 5px white;
+        transition: all 0.6s ease;
+       }
+       .box2>h2{
+        margin-top: 30px;
+       }
+       .box2>pre{
+        margin-top: 30px;
+        font-weight: bolder;
+        font-size: medium;
+        overflow: hidden;
+       }
+       .box3{
+        background-color: white;
+        text-align: center;
+        height: 200px;
+        width: 150px;
+        border-radius: 5px;
+        border-color: hotpink;
+        border-style: solid;
+        transform-style: preserve-3d;
+        transition:all 0.6s ease;
+       }
+       .box3:hover{
+        width: 200px;
+        box-shadow: 5px 5px 5px 5px white;
+        transition: all 0.6s ease;
+       }
+       .box3>h2{
+        margin-top: 30px;
+       }
+       .box3>pre{
+        margin-top: 30px;
+        font-weight: bolder;
+        font-size: medium;
+        overflow: hidden;
+       }
+       .sub-cont-5>h1{
+        background-color: white;
+        position: absolute;
+        top: 160px;
+        left: 650px;
+        background-image: url(sub\ img\ 1.jpg);
+        background-clip: text;
+        color: transparent;
+        font-size: xx-large;
+        font-weight: bold;
+        transform-style: preserve-3d;
+        transition: all 0.6s ease;
+       }
+       .sub-cont-5>h1:hover{
+        background-image: url(backimg1.jpg);
+        font-weight: bolder;
+        box-shadow: 5px 2px 5px 2px white;
+        transition: all 0.6s ease;
+       }
+       .sub-cont-5>img{
+        position: absolute;
+        right: 340px;
+        bottom: 250px;
+        border-radius: 10px;
+        transform-style: preserve-3d;
+        transition:all 0.6s ease;
+       }
+       .sub-cont-5>img:hover{
+        box-shadow: 7px 5px 10px 2px white;
+        transition:all 0.6s ease;
+       }
+       /* styling a background4 */
+       .background4{
+        background-color: black;
+        width: 100%;
+       height: 100vh;
+       border: 1px white solid;
+       }
+       form{
+        margin-top: 100px;
+        margin-left: 550px;
+       }
+       label{
+        width: 100px;
+        padding: 20px 5px 20px;
+        color: hotpink;
+        font-size:large;
+        font-weight: bolder;
+       }
+       input{
+        width: 300px;
+        height: 50px;
+       }
+       textarea{
+        height: 100px;
+        width: 300px;
+       }
+       form>button{
+        width: 100px;
+        height: 30px;
+        background-color: hotpink;
+        color: white;
+        margin-top: 20px;
+        margin-left: 85px;
+        font-weight: bolder;
+       }
+       .background4>h1{
+        position: absolute;
+        margin-top: 30px;
+        margin-left: 600px;
+       }
